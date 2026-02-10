@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# Virtual envs
+.venv/
+.venv_1/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+
+# Data and outputs
+data/
+results.json
+sweep_results.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

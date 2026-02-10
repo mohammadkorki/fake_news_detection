@@ -1,0 +1,3 @@
+{"id": "s1", "news_text": "A rumor says the city banned electric scooters.", "evidences": ["City council minutes show no scooter ban.", "Local news reports scooters still allowed."], "label": 0, "platform": "snopes", "topic": "policy"}
+{"id": "s2", "news_text": "A claim says a new vaccine causes severe side effects in most people.", "evidences": ["Clinical trial results show mild side effects in a small share.", "Health agency statement confirms safety."], "label": 0, "platform": "snopes", "topic": "health"}
+{"id": "s3", "news_text": "A post says the marathon raised funds for a new shelter.", "evidences": ["Charity press release confirms the donation.", "Photos show the shelter opening."], "label": 1, "platform": "snopes", "topic": "community"}

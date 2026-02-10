@@ -1,0 +1,37 @@
+data:
+  data_dir: data/processed
+  data_path: ""
+  dataset: snopes.jsonl
+  max_k: 10
+  max_len: 100
+  min_freq: 1
+split:
+  type: cross_platform
+  train_platform: snopes
+  test_platform: politifact
+  val_ratio: 0.1
+  seed: 42
+model:
+  backbone: declare
+  embed_dim: 128
+  hidden_dim: 128
+  dropout: 0.1
+  num_labels: 2
+  bert_name: bert-base-uncased
+dal:
+  enabled: true
+  alpha: 0.1
+  beta: 0.0
+  disc_hidden: 128
+  use_grl: false
+  grid: [0.001, 0.01, 0.1, 1.0]
+train:
+  batch_size: 8
+  epochs: 20
+  lr: 0.0005
+  patience: 10
+  seeds: [1, 2, 3, 4, 5]
+  results_path: results.json
+  sweep_results_path: sweep_results.json
+  use_cuda: true
+  deterministic: true

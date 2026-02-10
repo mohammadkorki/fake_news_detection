@@ -1,0 +1,3 @@
+{"id": "p1", "news_text": "A politician claimed taxes were cut by half last year.", "evidences": ["Budget records show only a small reduction.", "Independent analysis contradicts the claim."], "label": 0, "platform": "politifact", "topic": "economy"}
+{"id": "p2", "news_text": "A statement says the bridge repair finished on time.", "evidences": ["City infrastructure report confirms completion.", "Traffic advisories show reopening date."], "label": 1, "platform": "politifact", "topic": "infrastructure"}
+{"id": "p3", "news_text": "A post says unemployment reached a record low.", "evidences": ["Labor statistics show a moderate decline.", "Historical data show lower levels before."], "label": 0, "platform": "politifact", "topic": "economy"}
